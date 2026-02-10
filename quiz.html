@@ -1,0 +1,18 @@
+<h2>Basic Test - {{subject}}</h2>
+
+<form method="POST">
+{% for q in questions %}
+	<div>
+		<p>{{ loop.index }}. {{ q.q }}</p>
+		{% set qi = loop.index0 %}
+		{% for choice in q.choices %}
+			<label>
+				<input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}"> {{ choice }}
+			</label><br>
+		{% endfor %}
+	</div>
+	<br>
+{% endfor %}
+
+<button>Submit</button>
+</form>

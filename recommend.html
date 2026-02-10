@@ -1,0 +1,11 @@
+<h2>Recommended Level: {{level}}</h2>
+
+<h3>Study these modules:</h3>
+
+<ul>
+{% for m in modules %}
+<li>{{m[0]}}</li>
+{% endfor %}
+</ul>
+
+<a href="/">Restart</a>
